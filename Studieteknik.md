@@ -14,3 +14,5 @@
 * Søg på fag (tast 1)
 * Søg på lære (tast 2)
 * Søg på elev (tast 3)
+
+###Design
