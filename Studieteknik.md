@@ -11,4 +11,6 @@
 ### [My Board](https://www.markdowntutorial.com/conclusion/)
 *
 ### User story for søgemaskine for h2 forløb:
-* Besvar her...
+* Søg på fag (tast 1)
+* Søg på elev (tast 2)
+* Søg på lære (tast 3)
