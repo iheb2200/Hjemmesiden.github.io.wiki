@@ -12,5 +12,5 @@
 *
 ### User story for søgemaskine for h2 forløb:
 * Søg på fag (tast 1)
-* Søg på elev (tast 2)
-* Søg på lære (tast 3)
+* Søg på lære (tast 2)
+* Søg på elev (tast 3)
